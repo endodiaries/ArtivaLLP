@@ -42,16 +42,13 @@
     revealables.forEach(function (el) { el.classList.add('is-in'); });
   }
 
-  /* ---------- Practice rows: a small portrait with the matching prop floats beside the row ---------- */
+  /* ---------- Practice rows: a small photo floats beside the row ---------- */
   var peek = document.querySelector('.practice__peek');
   var list = document.querySelector('.practice__list');
   if (peek && list) {
-    var propEl = peek.querySelector('[data-peek-prop]');
-    var personEl = peek.querySelector('[data-peek-person]');
+    var peekImg = peek.querySelector('[data-peek-img]');
     var show = function (li) {
-      // Once photos exist: swap an <img> src here from li.dataset.prop.
-      propEl.textContent = li.dataset.prop;
-      personEl.textContent = '[Team member ' + li.dataset.person + ']';
+      if (peekImg && li.dataset.photo && peekImg.getAttribute('src') !== li.dataset.photo) peekImg.src = li.dataset.photo;
       peek.style.setProperty('--y', (li.offsetTop + li.offsetHeight / 2) + 'px');
       peek.classList.add('is-on');
     };

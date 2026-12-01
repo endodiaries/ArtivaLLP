@@ -24,8 +24,7 @@ To use Formspree instead, edit the form on `index.html` and `contact/index.html`
 
 - `index.html`: the homepage
 - `practice-areas/`: the hub and seven area pages
-- `cleared/`: client stories
-  - `example-story/` is the template; it has a noindex tag
+- `clientele/`: the client list (copy one `<li>` per client)
 - `about/`: the about page
   - `team/`: the team page
 - `insights/`: the article index
