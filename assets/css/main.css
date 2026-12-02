@@ -485,6 +485,10 @@ em { font-style: italic; }
   .hero__inner { gap: 0; padding-top: clamp(0.5rem, 2svh, 1.5rem); }
   .hero__visual { order: -1; }
   .hero__copy { max-width: none; margin-top: calc(-1 * clamp(3rem, 9svh, 5rem)); padding-bottom: clamp(2rem, 5svh, 3rem); }
+  /* Phones and tablets: centre the headline, intro and buttons */
+  .hero__copy { justify-items: center; text-align: center; }
+  .hero__title, .hero__lede { margin-inline: auto; }
+  .hero__actions { justify-content: center; flex-direction: column; gap: 1.1rem; }
   .hero__cutout { width: min(100%, calc(min(54svh, 32rem) * 0.799)); }
   .hero__giant { font-size: 30vw; margin-top: 0; }
   .hero__arch { width: min(100%, 30rem); }
