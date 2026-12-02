@@ -1,0 +1,20 @@
+# Caching rules for Netlify (other hosts: set the same Cache-Control headers).
+# Pages are always checked for updates; assets are kept so repeat visits load instantly.
+
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# The stylesheet and script are linked with ?v=N, which changes whenever they do
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Photos and logos: kept for 30 days. Give a replaced photo a new file name to update it straight away.
+/assets/images/*
+  Cache-Control: public, max-age=2592000

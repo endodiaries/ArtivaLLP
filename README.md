@@ -20,6 +20,12 @@ To use Formspree instead, edit the form on `index.html` and `contact/index.html`
 1. Set `action="https://formspree.io/f/<form-id>"`.
 2. Remove `data-netlify` and `netlify-honeypot`.
 
+## Speed and caching
+
+- `_headers` sets caching on Netlify: pages are always re-checked, the stylesheet, script and fonts are kept for a year, and images for 30 days.
+- The stylesheet and script are linked as `main.css?v=N` and `main.js?v=N`. When you change either file, raise `N` on every page so visitors get the new version.
+- To replace a photo straight away, give the new file a new name.
+
 ## Structure
 
 - `index.html`: the homepage
