@@ -640,7 +640,7 @@ em { font-style: italic; }
   color: var(--copper-deep);
 }
 .clause__checks .flag { justify-self: start; }
-.clause__disclaimer { max-width: 62rem; margin-top: clamp(2rem, 4vw, 3rem); }
+.clause__disclaimer { max-width: 48rem; margin-top: clamp(2rem, 4vw, 3rem); font-size: 0.75rem; font-style: italic; line-height: 1.6; }
 .clause__text {
   font-family: var(--serif);
   font-size: clamp(1.375rem, 1.1rem + 1.1vw, 1.875rem);
