@@ -34,7 +34,7 @@ To use Formspree instead, edit the form on `index.html` and `contact/index.html`
 - `about/`: the about page
   - `team/`: the team page
 - `insights/`: the article index
-  - `article-template/` is the article template; it has a noindex tag
+  - each article has its own folder; to add one, copy an existing article folder, change the text, and add it to `insights/index.html`, the homepage Insights list and `sitemap.xml`
 - `contact/`: the contact page
   - `thanks/`: the page shown after an enquiry is sent without JavaScript
 - `privacy/`, `terms/`, `cookies/`, `404.html`: legal pages and the error page

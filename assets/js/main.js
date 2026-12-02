@@ -27,7 +27,7 @@
   }
 
   /* ---------- Scroll reveals and wave dividers ---------- */
-  var revealables = document.querySelectorAll('.reveal, .soundline');
+  var revealables = document.querySelectorAll('.reveal, .soundline, .route');
   if ('IntersectionObserver' in window && !reduceMotion) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {

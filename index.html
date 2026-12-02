@@ -22,9 +22,9 @@
   <link rel="preload" href="assets/fonts/cormorant-garamond-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/main.css?v=31">
+  <link rel="stylesheet" href="assets/css/main.css?v=32">
   <script>document.documentElement.classList.add('js')</script>
-  <script src="assets/js/main.js?v=31" defer></script>
+  <script src="assets/js/main.js?v=32" defer></script>
 
   <script type="application/ld+json">
   {
@@ -259,27 +259,17 @@
           <a class="link-wave" href="clientele/">All clients</a>
         </div>
 
-        <!-- PLACEHOLDER CLIENTS: owner to supply three clients (name and short note), listed with their permission. -->
+        <!-- Clients: copy one <li> per client. List a client only with their permission. -->
         <ul class="clients clients--rail">
           <li class="client reveal" style="--i:0">
             <img class="client__image" src="assets/images/clients/kold-af.jpg" alt="KOLD AF" width="800" height="800" loading="lazy" decoding="async">
             <h3 class="client__name">KOLD AF</h3>
-            <!-- PLACEHOLDER: short note about KOLD AF to follow from the owner. -->
-            <p class="client__note">Music artist. [Short note to follow.]</p>
+            <p class="client__note">Music artist. ARTIVA looks after the rights and agreements behind her music.</p>
           </li>
           <li class="client reveal" style="--i:1">
             <img class="client__image" src="assets/images/clients/drey-foryoursoul.jpg" alt="Drey Foryoursoul" width="800" height="800" loading="lazy" decoding="async">
             <h3 class="client__name">Drey Foryoursoul</h3>
-            <!-- PLACEHOLDER: short note about Drey Foryoursoul to follow from the owner. -->
-            <p class="client__note">Music artist. [Short note to follow.]</p>
-          </li>
-          <li class="client reveal" style="--i:2">
-            <!-- PLACEHOLDER CLIENT IMAGE: square, 800 x 800 px (a photo or a logo). Replace this div with <img class="client__image" src="…" alt="[Client name]" width="800" height="800" loading="lazy"> -->
-            <div class="client__image client__image--empty" role="img" aria-label="Placeholder for a client image">
-              <span>Client image</span>
-            </div>
-            <h3 class="client__name">[Client name]</h3>
-            <p class="client__note">[Short note: who the client is and how ARTIVA works with them, in one or two sentences.]</p>
+            <p class="client__note">Music artist. ARTIVA looks after the rights and agreements behind his music.</p>
           </li>
         </ul>
       </div>
@@ -338,21 +328,20 @@
       </div>
     </section>
 
-    <!-- ============ 8. AFRICAN FOUNDATION, INTERNATIONAL OUTLOOK ============ -->
+    <!-- ============ 8. NO BORDERS ============ -->
     <section class="band on-navy" aria-labelledby="band-title">
       <div class="wrap">
-        <p class="eyebrow">African foundation, international outlook</p>
-        <!-- PLACEHOLDER: markets to confirm. -->
-        <h2 id="band-title" class="band__line">Rooted in <em>Lagos</em>.<br> Working wherever the work travels.</h2>
-        <ul class="band__markets" aria-label="Markets">
-          <li>[Market]</li><li>[Market]</li><li>[Market]</li><li>[Market]</li><li>[Market]</li>
-        </ul>
+        <p class="eyebrow">No borders</p>
+        <h2 id="band-title" class="band__line">Great work travels.<br> <em>Your rights go with it.</em></h2>
+        <ol class="route" aria-label="Where creative work goes">
+          <li>The studio</li><li>The stage</li><li>The screen</li><li>Every stream</li><li>Worldwide</li>
+        </ol>
+        <p class="band__text">From the studio to stages, screens and streaming platforms around the world, your work moves fast and far. We make sure your rights move with it, wherever it lands.</p>
       </div>
     </section>
 
     <!-- ============ 9. INSIGHTS ============ -->
-    <!-- Hidden until there are at least three published articles. Remove the `hidden` attribute and fill the cards. -->
-    <section class="insights on-ivory" aria-labelledby="insights-title" hidden>
+    <section class="insights on-ivory" aria-labelledby="insights-title">
       <div class="wrap">
         <div class="section-head section-head--split">
           <div>
@@ -362,9 +351,9 @@
           <a class="link-wave" href="insights/">All insights</a>
         </div>
         <ul class="insights__list">
-          <li><article><p class="eyebrow">[Topic]</p><h3><a href="insights/">[Article title]</a></h3><p>[One-line summary]</p></article></li>
-          <li><article><p class="eyebrow">[Topic]</p><h3><a href="insights/">[Article title]</a></h3><p>[One-line summary]</p></article></li>
-          <li><article><p class="eyebrow">[Topic]</p><h3><a href="insights/">[Article title]</a></h3><p>[One-line summary]</p></article></li>
+          <li><article><p class="eyebrow">Music rights</p><h3><a href="insights/split-sheets-agree-who-owns-the-song/">Split sheets: agree who owns the song before it drops</a></h3><p>A one-page agreement, signed in the studio, can save years of arguments when the song starts earning.</p><p class="meta-row"><span>Victor Ekpo</span><span>4 min read</span></p></article></li>
+          <li><article><p class="eyebrow">Contracts</p><h3><a href="insights/five-clauses-to-read-twice-in-a-record-deal/">Five clauses to read twice before you sign a record deal</a></h3><p>The parts of a recording contract that decide how long you are tied in, who owns your music and when you get paid.</p><p class="meta-row"><span>Victor Ekpo</span><span>5 min read</span></p></article></li>
+          <li><article><p class="eyebrow">Intellectual property</p><h3><a href="insights/why-your-stage-name-deserves-a-trademark/">Why your stage name deserves a trademark</a></h3><p>Your name is your brand. Registering it as a trademark helps make sure nobody else can build a business on it.</p><p class="meta-row"><span>Rukayat Bakare</span><span>4 min read</span></p></article></li>
         </ul>
       </div>
     </section>
@@ -473,18 +462,16 @@
             </ul>
           </div>
           <div>
-            <h2 class="credit__role">Follow</h2>
-            <!-- PLACEHOLDER: social profile links to supply. -->
+            <h2 class="credit__role">Contact</h2>
             <ul>
-              <li>[Instagram]</li>
-              <li>[LinkedIn]</li>
+              <li><a class="link-wave" href="mailto:vie@artivallp.com">vie@artivallp.com</a></li>
             </ul>
           </div>
         </nav>
       </div>
       <div class="site-footer__base">
         <p class="fine">The content of this site is general information, not legal advice. Contacting ARTIVA through this site does not create a lawyer–client relationship.</p>
-        <p class="fine">© <span data-year>2026</span> Artiva Collective. Lekki, Lagos, Nigeria.</p>
+        <p class="fine">© <span data-year>2026</span> Artiva Collective.</p>
       </div>
     </div>
   </footer>

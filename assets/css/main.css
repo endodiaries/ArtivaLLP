@@ -803,25 +803,56 @@ em { font-style: italic; }
 .steps__list p { color: var(--fg-soft); max-width: 22rem; }
 .steps__cta { margin-top: clamp(3rem, 6vw, 4.5rem); }
 
-/* ---------- 8. African foundation band ---------- */
-.band { padding-block: var(--section); text-align: center; }
-.band .wrap { display: grid; justify-items: center; gap: 1.75rem; }
-.band__line { font-size: clamp(2.25rem, 1.3rem + 3.8vw, 5rem); font-weight: 400; line-height: 1.1; }
+/* ---------- 8. No borders band ---------- */
+.band { padding-block: var(--section); text-align: center; overflow: hidden; }
+.band .wrap { display: grid; justify-items: center; gap: clamp(1.75rem, 3vw, 2.5rem); }
+.band__line { font-size: clamp(2.25rem, 1.3rem + 3.8vw, 5rem); font-weight: 400; line-height: 1.08; }
 .band__line em { color: var(--copper-light); }
-.band__markets {
+.band__text { max-width: 40rem; color: var(--fg-soft); }
+/* The route a piece of work travels, joined by copper arrows */
+.route {
+  list-style: none;
+  margin: 0;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem) 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.5rem 0;
-  padding-top: 1.75rem;
-  border-top: 1px solid var(--rule);
-  font-size: var(--t-label);
-  font-weight: 500;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--fg-soft);
+  align-items: center;
+  gap: 0.6rem 0;
+  border-block: 1px solid rgba(245, 241, 232, 0.14);
+  width: min(100%, 64rem);
 }
-.band__markets li:not(:last-child)::after { content: "·"; margin-inline: 1rem; color: var(--copper-light); }
+.route li {
+  display: flex;
+  align-items: center;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.875rem);
+  color: var(--ivory);
+  white-space: nowrap;
+}
+.route li:not(:last-child)::after {
+  content: "";
+  width: clamp(1.75rem, 4vw, 3.5rem);
+  height: 1px;
+  margin-inline: clamp(0.75rem, 1.6vw, 1.25rem);
+  background: linear-gradient(90deg, rgba(211, 154, 120, 0.2), var(--copper-light));
+  -webkit-mask: linear-gradient(#000, #000);
+}
+.route li:last-child { color: var(--copper-light); }
+@media (max-width: 599px) {
+  .route { flex-direction: column; gap: 0.35rem; }
+  .route li { flex-direction: column; }
+  .route li:not(:last-child)::after { width: 1px; height: 1.1rem; margin: 0.4rem 0 0; background: linear-gradient(rgba(211, 154, 120, 0.2), var(--copper-light)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .js .route li { opacity: 0; transform: translateY(10px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
+  .js .route li:nth-child(2) { transition-delay: 0.12s; }
+  .js .route li:nth-child(3) { transition-delay: 0.24s; }
+  .js .route li:nth-child(4) { transition-delay: 0.36s; }
+  .js .route li:nth-child(5) { transition-delay: 0.48s; }
+  .js .route.is-in li { opacity: 1; transform: none; }
+}
 
 /* ---------- 9. Insights ---------- */
 .insights { padding-block: var(--section); }
