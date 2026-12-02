@@ -20,9 +20,9 @@
   <link rel="preload" href="assets/images/photos/team-hero.jpg" as="image" fetchpriority="high">
   <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/main.css?v=15">
+  <link rel="stylesheet" href="assets/css/main.css?v=21">
   <script>document.documentElement.classList.add('js')</script>
-  <script src="assets/js/main.js?v=15" defer></script>
+  <script src="assets/js/main.js?v=21" defer></script>
 
   <script type="application/ld+json">
   {
@@ -251,7 +251,7 @@
         </div>
 
         <!-- PLACEHOLDER CLIENTS: owner to supply three clients (name and short note), listed with their permission. -->
-        <ul class="clients">
+        <ul class="clients clients--rail">
           <li class="client reveal" style="--i:0">
             <!-- PLACEHOLDER CLIENT IMAGE: square, 800 x 800 px (a photo or a logo). Replace this div with <img class="client__image" src="…" alt="[Client name]" width="800" height="800" loading="lazy"> -->
             <div class="client__image client__image--empty" role="img" aria-label="Placeholder for a client image">
@@ -397,6 +397,17 @@
           <div class="field">
             <label for="f-role">What you do</label>
             <select id="f-role" name="role" required>
+              <option value="">Choose one</option>
+              <option>Artist or musician</option>
+              <option>Filmmaker or producer</option>
+              <option>Writer or creator</option>
+              <option>Entertainment business</option>
+              <option>Other industry professional</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-help">What you need help with</label>
+            <select id="f-help" name="help" required>
               <option value="">Choose one</option>
               <option>Music rights</option>
               <option>Film and television</option>

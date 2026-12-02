@@ -396,6 +396,15 @@ em { font-style: italic; }
   width: 100%;
   margin: clamp(0.75rem, 3svh, 2rem) 0 calc(-1 * clamp(5rem, 22svh, 12rem));
 }
+/* Phones: overlap less, so the headline sits below their hands */
+@media (max-width: 959px) {
+  .hero__scene { margin-bottom: calc(-1 * clamp(3rem, 11svh, 6rem)); }
+}
+/* Lift the photo a little towards the mark */
+.hero__portrait { translate: 0 -1rem; }
+@media (min-width: 960px) {
+  .hero__portrait { translate: 0 calc(-1 * clamp(1.5rem, 5svh, 3.5rem)); }
+}
 /* Copper glow behind the two of them */
 .hero__scene::before {
   content: "";
@@ -452,15 +461,20 @@ em { font-style: italic; }
   }
 }
 
-.hero__copy { position: relative; z-index: 2; grid-row: 3; display: grid; justify-items: center; gap: 1.5rem; }
+.hero__copy { position: relative; z-index: 2; grid-row: 3; display: grid; justify-items: center; gap: clamp(2.5rem, 6svh, 3.75rem); }
 .hero__title {
-  font-size: clamp(1.875rem, 1.25rem + 2.2vw, 3.25rem);
+  font-size: clamp(1.625rem, 1.15rem + 1.6vw, 2.625rem);
   line-height: 1.08;
   max-width: 22ch;
   font-weight: 500;
   text-wrap: balance;
 }
 .hero__title em { font-style: italic; color: var(--copper-light); }
+/* Computers: a smaller two-line headline with generous space before the buttons */
+@media (min-width: 960px) {
+  .hero__copy { gap: clamp(3rem, 7svh, 4.5rem); }
+  .hero__title { font-size: clamp(1.75rem, 1.1rem + 1.1vw, 2.25rem); max-width: 30ch; }
+}
 .hero__actions .btn { min-height: 44px; padding: 0.6rem 1.15rem; font-size: 0.75rem; letter-spacing: 0.14em; gap: 0.5rem; }
 .hero__actions {
   display: flex;
@@ -712,8 +726,23 @@ em { font-style: italic; }
 
 /* ---------- 5. Clientele ---------- */
 .clientele { padding-block: var(--section); }
-.clients { list-style: none; margin: 0 0 2.5rem; padding: 0; display: grid; gap: 2.5rem 1.5rem; }
-@media (min-width: 768px) { .clients { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.clients { list-style: none; margin: 0 0 2.5rem; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
+@media (min-width: 768px) { .clients { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 1.5rem; } }
+/* Homepage on phones: a swipeable row, the next card peeking in */
+@media (max-width: 767px) {
+  .clients--rail {
+    display: flex;
+    gap: 1rem;
+    margin-inline: calc(-1 * var(--gutter));
+    padding-inline: var(--gutter);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    scrollbar-width: none;
+  }
+  .clients--rail::-webkit-scrollbar { display: none; }
+  .clients--rail .client { flex: 0 0 72%; scroll-snap-align: start; }
+}
 .client { display: grid; align-content: start; gap: 0.75rem; padding-top: 1.75rem; border-top: 1px solid var(--accent); }
 .client__image { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; margin-bottom: 0.5rem; background: var(--paper); }
 .client__image--empty {
@@ -727,7 +756,7 @@ em { font-style: italic; }
   text-transform: uppercase;
   color: var(--fg-soft);
 }
-.client__name { font-size: clamp(1.5rem, 1.3rem + 0.8vw, 1.875rem); margin: 0; }
+.client__name { font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.875rem); margin: 0; }
 .client__note { margin: 0; font-size: var(--t-small); }
 
 /* ---------- 6. The owner's story ---------- */
