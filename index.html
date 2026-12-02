@@ -20,9 +20,9 @@
   <link rel="preload" href="assets/images/photos/team-hero.jpg" as="image" fetchpriority="high">
   <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/main.css?v=21">
+  <link rel="stylesheet" href="assets/css/main.css?v=26">
   <script>document.documentElement.classList.add('js')</script>
-  <script src="assets/js/main.js?v=21" defer></script>
+  <script src="assets/js/main.js?v=26" defer></script>
 
   <script type="application/ld+json">
   {
@@ -69,33 +69,40 @@
 
   <main id="main">
 
-    <!-- ============ 1. OPENING: a title card ============ -->
+    <!-- ============ 1. OPENING: an editorial cover ============ -->
     <section class="hero on-navy" aria-labelledby="hero-title">
-      <div class="hero__stage">
-        <div class="hero__top">
-          <!-- The Soundline mark (supplied artwork, paths unchanged). The A draws, then the wave pulses. -->
-          <svg class="hero__mark" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-            <path class="hero__mark-a" pathLength="1" d="M40 173.333L100 23.3333L160 173.333"/>
-            <path class="hero__mark-wave" pathLength="1" d="M58.3333 126.667H75L81.6667 103.333L90 153.333L100 80L110 153.333L118.333 103.333L125 126.667H141.667"/>
-          </svg>
-          <p class="eyebrow hero__tagline">The Law Behind Entertainment</p>
-        </div>
-
-        <!-- The scene: the team, framed like a shot -->
-        <div class="hero__scene">
-          <figure class="hero__portrait">
-            <img class="hero__cutout" src="assets/images/photos/team-hero.jpg" alt="Victor Ekpo, Lead Partner, and Rukayat Bakare, Lead Associate, standing either side of a stepladder" width="1121" height="1403" fetchpriority="high">
-            <span class="hero__frame" aria-hidden="true"></span>
-          </figure>
-        </div>
-
+      <div class="wrap hero__inner">
         <div class="hero__copy">
           <h1 id="hero-title" class="hero__title">Behind every great work is someone who deserves to <em>own&nbsp;it.</em></h1>
+          <p class="hero__lede">Entertainment lawyers for artists, filmmakers, creators and the businesses behind them. Rooted in Lagos, working wherever the work travels.</p>
           <div class="hero__actions">
             <a class="btn" href="#enquire">Tell us about your project <span class="btn__arrow" aria-hidden="true">→</span></a>
             <a class="link-wave link-quiet" href="#what-we-do">See what we do</a>
           </div>
         </div>
+
+        <!-- The cover: a copper stage arch, a giant "Own it" behind the team, and a spinning record-style badge -->
+        <div class="hero__visual">
+          <span class="hero__arch" aria-hidden="true"></span>
+          <span class="hero__giant" aria-hidden="true">Own it.</span>
+          <img class="hero__cutout" src="assets/images/photos/team-hero.jpg" alt="Victor Ekpo, Lead Partner, and Rukayat Bakare, Lead Associate, standing either side of a stepladder" width="1121" height="1403" fetchpriority="high">
+          <svg class="hero__badge" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <defs><path id="badge-ring" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+            <circle cx="100" cy="100" r="96" class="hero__badge-disc"/>
+            <g class="hero__badge-spin">
+              <text><textPath href="#badge-ring" textLength="462" lengthAdjust="spacing">THE LAW BEHIND ENTERTAINMENT ✦ ARTIVA ✦</textPath></text>
+            </g>
+            <g transform="translate(64 62) scale(0.36)">
+              <path class="hero__badge-a" d="M40 173.333L100 23.3333L160 173.333"/>
+              <path class="hero__badge-wave" d="M58.3333 126.667H75L81.6667 103.333L90 153.333L100 80L110 153.333L118.333 103.333L125 126.667H141.667"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Rolling credits: the practice areas -->
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="hero__track"><span>Music rights</span><i>✦</i><span>Film and television</span><i>✦</i><span>Intellectual property</span><i>✦</i><span>Copyright registration</span><i>✦</i><span>Talent representation</span><i>✦</i><span>Business development</span><i>✦</i><span>Commercial partnerships</span><i>✦</i><span>Endorsements</span><i>✦</i><span>Legal enforcement</span><i>✦</i><span>Music rights</span><i>✦</i><span>Film and television</span><i>✦</i><span>Intellectual property</span><i>✦</i><span>Copyright registration</span><i>✦</i><span>Talent representation</span><i>✦</i><span>Business development</span><i>✦</i><span>Commercial partnerships</span><i>✦</i><span>Endorsements</span><i>✦</i><span>Legal enforcement</span><i>✦</i></div>
       </div>
     </section>
 
@@ -253,20 +260,16 @@
         <!-- PLACEHOLDER CLIENTS: owner to supply three clients (name and short note), listed with their permission. -->
         <ul class="clients clients--rail">
           <li class="client reveal" style="--i:0">
-            <!-- PLACEHOLDER CLIENT IMAGE: square, 800 x 800 px (a photo or a logo). Replace this div with <img class="client__image" src="…" alt="[Client name]" width="800" height="800" loading="lazy"> -->
-            <div class="client__image client__image--empty" role="img" aria-label="Placeholder for a client image">
-              <span>Client image</span>
-            </div>
-            <h3 class="client__name">[Client name]</h3>
-            <p class="client__note">[Short note: who the client is and how ARTIVA works with them, in one or two sentences.]</p>
+            <img class="client__image" src="assets/images/clients/kold-af.jpg" alt="KOLD AF" width="800" height="800" loading="lazy" decoding="async">
+            <h3 class="client__name">KOLD AF</h3>
+            <!-- PLACEHOLDER: short note about KOLD AF to follow from the owner. -->
+            <p class="client__note">Music artist. [Short note to follow.]</p>
           </li>
           <li class="client reveal" style="--i:1">
-            <!-- PLACEHOLDER CLIENT IMAGE: square, 800 x 800 px (a photo or a logo). Replace this div with <img class="client__image" src="…" alt="[Client name]" width="800" height="800" loading="lazy"> -->
-            <div class="client__image client__image--empty" role="img" aria-label="Placeholder for a client image">
-              <span>Client image</span>
-            </div>
-            <h3 class="client__name">[Client name]</h3>
-            <p class="client__note">[Short note: who the client is and how ARTIVA works with them, in one or two sentences.]</p>
+            <img class="client__image" src="assets/images/clients/drey-foryoursoul.jpg" alt="Drey Foryoursoul" width="800" height="800" loading="lazy" decoding="async">
+            <h3 class="client__name">Drey Foryoursoul</h3>
+            <!-- PLACEHOLDER: short note about Drey Foryoursoul to follow from the owner. -->
+            <p class="client__note">Music artist. [Short note to follow.]</p>
           </li>
           <li class="client reveal" style="--i:2">
             <!-- PLACEHOLDER CLIENT IMAGE: square, 800 x 800 px (a photo or a logo). Replace this div with <img class="client__image" src="…" alt="[Client name]" width="800" height="800" loading="lazy"> -->
@@ -375,7 +378,7 @@
             <span class="credit__role">Or write to</span>
             <a class="credit__name link-wave" href="mailto:vie@artivallp.com">vie@artivallp.com</a>
           </p>
-          <p class="fine">Please don't send confidential or sensitive details in a first message. Your enquiry is read only by [named recipient: owner to supply] at ARTIVA. Sending it does not create a lawyer–client relationship.</p>
+          <p class="fine">Please don't send confidential or sensitive details in a first message. Your enquiry is read only by our lawyers, Victor Ekpo and Rukayat Bakare. Sending it does not create a lawyer–client relationship.</p>
         </div>
 
         <!-- FORM: works with Netlify Forms as is. For Formspree, set action="https://formspree.io/f/[form-id]"
