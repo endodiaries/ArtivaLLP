@@ -1,0 +1,7 @@
+# Netlify settings for the ARTIVA website.
+# The site is plain HTML, CSS and JavaScript: there is nothing to build.
+[build]
+  publish = "."
+  command = ""
+
+# Caching and security headers live in _headers. 404.html is served for missing pages automatically.
