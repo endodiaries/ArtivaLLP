@@ -132,14 +132,17 @@
       submit.firstChild.textContent = 'Sending… ';
 
       var data = new FormData(form);
-      var isNetlify = form.hasAttribute('data-netlify');
-      var request = isNetlify
-        ? fetch('/', {
+      // Netlify strips data-netlify when it publishes the page, so detect Formspree instead:
+      // a Formspree action gets JSON; everything else is sent to Netlify Forms, URL-encoded, with form-name.
+      var isFormspree = /formspree\.io/.test(form.getAttribute('action') || '');
+      if (!isFormspree && !data.has('form-name')) data.append('form-name', form.getAttribute('name') || 'enquiry');
+      var request = isFormspree
+        ? fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+        : fetch('/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
             body: new URLSearchParams(data).toString()
-          })
-        : fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+          });
 
       request
         .then(function (res) { if (!res.ok) throw new Error(res.status); done(); })
