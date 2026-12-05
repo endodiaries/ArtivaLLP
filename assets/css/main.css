@@ -1107,3 +1107,7 @@ em { font-style: italic; }
 /* Photographs */
 .photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: var(--navy); border: 1px solid var(--rule); }
 .member .photo { max-width: 26rem; }
+
+/* Footer social link with icon */
+.site-footer a.footer__social { display: inline-flex; align-items: center; gap: 0.5rem; }
+.site-footer a.footer__social svg { width: 1rem; height: 1rem; fill: currentColor; flex: none; }
