@@ -48,7 +48,7 @@
   if (peek && list) {
     var peekImg = peek.querySelector('[data-peek-img]');
     var show = function (li) {
-      if (peekImg && li.dataset.photo && peekImg.getAttribute('src') !== li.dataset.photo) peekImg.src = li.dataset.photo;
+      if (peekImg && li.dataset.photo && peekImg.getAttribute('src') !== li.dataset.photo) { peekImg.src = li.dataset.photo; if (li.dataset.alt) peekImg.alt = li.dataset.alt; }
       peek.style.setProperty('--y', (li.offsetTop + li.offsetHeight / 2) + 'px');
       peek.classList.add('is-on');
     };

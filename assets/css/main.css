@@ -1111,3 +1111,23 @@ em { font-style: italic; }
 /* Footer social link with icon */
 .site-footer a.footer__social { display: inline-flex; align-items: center; gap: 0.5rem; }
 .site-footer a.footer__social svg { width: 1rem; height: 1rem; fill: currentColor; flex: none; }
+
+/* Homepage header: the Soundline mark beside the ARTIVA name */
+.brand__lockup { display: block; width: 168px; height: auto; overflow: visible; }
+.owner__note p + p { margin-top: 0.9em; }
+.brand__a { fill: none; stroke: var(--ivory); stroke-width: 11.6667; stroke-linecap: square; }
+.brand__wave { fill: none; stroke: var(--copper); stroke-width: 7.5; stroke-linecap: round; stroke-linejoin: round; transform-box: view-box; transform-origin: 100px 126.667px; }
+.brand__word { fill: var(--ivory); }
+@media (prefers-reduced-motion: no-preference) {
+  .brand__a, .brand__wave { stroke-dasharray: 1 1.02; }
+  .brand__a { animation: lockup-draw 0.9s var(--ease) 0.1s both; }
+  .brand__wave { animation: lockup-draw 0.7s var(--ease) 0.55s both, pulse 0.7s var(--ease) 1.25s; }
+  .brand__word { animation: lockup-write 0.9s var(--ease) 0.95s both; }
+}
+@keyframes lockup-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes lockup-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* Phones: leave room at the end of the page for Netlify's fixed badge */
+@media (max-width: 767px) {
+  .site-footer { padding-bottom: 5rem; }
+}
