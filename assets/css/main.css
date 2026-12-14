@@ -550,8 +550,9 @@ em { font-style: italic; }
 
 /* ---------- Scroll reveal ---------- */
 @media (prefers-reduced-motion: no-preference) {
-  .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); transition-delay: calc(var(--i, 0) * 100ms); }
-  .js .reveal.is-in { opacity: 1; transform: none; }
+  /* Fade only: cards stay put inside their own section while scrolling */
+  .js .reveal { opacity: 0; transition: opacity 0.6s var(--ease); transition-delay: calc(min(var(--i, 0), 3) * 80ms); }
+  .js .reveal.is-in { opacity: 1; }
 }
 
 /* ---------- 2. Who we work with: end credits ---------- */
@@ -673,8 +674,8 @@ em { font-style: italic; }
 @media (prefers-reduced-motion: no-preference) {
   .js .flag { background-size: 0 2px; transition: background-size 1s var(--ease); transition-delay: calc(0.3s + var(--i, 0) * 450ms); }
   .js .is-in .flag { background-size: 100% 2px; }
-  .js .clause__notes li { opacity: 0; transform: translateX(-10px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); transition-delay: calc(0.9s + var(--i, 0) * 450ms); }
-  .js .is-in .clause__notes li { opacity: 1; transform: none; }
+  .js .clause__notes li { opacity: 0; transition: opacity 0.6s var(--ease); transition-delay: calc(0.4s + var(--i, 0) * 150ms); }
+  .js .is-in .clause__notes li { opacity: 1; }
 }
 
 /* ---------- 4. What we do ---------- */
